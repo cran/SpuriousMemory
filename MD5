@@ -1,0 +1,17 @@
+7acd80bd5450226c5f148cee68a2b166 *DESCRIPTION
+9fd9a4f0999f020fa48a5f27a48c855b *NAMESPACE
+7f942da1517a6dc3b1d588e45daadd33 *NEWS.md
+3d4d06c235be7b0cd9740bad721141f2 *R/Longmemorytest.R
+4006c190f52c735cc37d7b1227e51bc3 *R/SpuriousMemory-package.R
+ff805ac88ee143fc585e66e4efd32f11 *R/data-RV5min.R
+b12204773450980d223e94d74d74e330 *R/filterx.R
+6f3be3652292db0c1d5da0e6cea3cda3 *README.md
+94aa3dae192c5930ae901eb28439a789 *build/vignette.rds
+3b6bb3a125a42ccde20ff9e2a5cf508a *data/RV5min.rda
+0c6886a49be5c94599657ea7e129c194 *inst/doc/introduction.R
+4c22d705e5dbd87a3d637786bde5c68a *inst/doc/introduction.Rmd
+d2a683e69be7d03683e3f47aff705a7a *inst/doc/introduction.html
+a484f17885b0acea12e3e0945b00f3ac *man/Longmemorytest.Rd
+82ebb5577bbb0d7fd6c85970593b7faa *man/RV5min.Rd
+5eba2c72d4f45b9ace43618a51de6307 *man/filterx.Rd
+4c22d705e5dbd87a3d637786bde5c68a *vignettes/introduction.Rmd
